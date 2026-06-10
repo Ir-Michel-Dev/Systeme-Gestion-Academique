@@ -26,20 +26,20 @@ Cette solution permet de centraliser les informations des étudiants, enseignant
 ### Formulaire de lancement
 
 <p align="center">
-  <img src="lancement.PNG" width="300">
+  <img src="lancement.PNG" width="500">
 </p>
 
 ### Formulaire de connexion
 
 <p align="center">
-  <img src="connexion.PNG" width="350">
+  <img src="connexion.PNG" width="500">
 </p>
 
 
 ### Formulaire d'accueil
 
 <p align="center">
-  <img src="accueil.PNG" width="400">
+  <img src="accueil.PNG" width="500">
 </p>
 
 ## 4. Architecture du système
