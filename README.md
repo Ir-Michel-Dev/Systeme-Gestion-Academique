@@ -23,25 +23,24 @@ Cette solution permet de centraliser les informations des étudiants, enseignant
 
 ## 3. Captures d'écran
 
-### Tableau de bord principal
+### Formulaire de lancement
 
-(Ajouter capture)
+<p align="center">
+  <img src="lancement.PNG" width="300">
+</p>
 
-### Gestion des étudiants
+### Formulaire de connexion
 
-(Ajouter capture)
+<p align="center">
+  <img src="connexion.PNG" width="350">
+</p>
 
-### Gestion des enseignants
 
-(Ajouter capture)
+### Formulaire d'accueil
 
-### Gestion des cours
-
-(Ajouter capture)
-
-### Délibérations et résultats
-
-(Ajouter capture)
+<p align="center">
+  <img src="accueil.PNG" width="400">
+</p>
 
 ## 4. Architecture du système
 
